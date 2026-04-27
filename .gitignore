@@ -1,0 +1,11 @@
+# Compiled binaries
+bin/
+
+# TLS certificates (generate locally)
+certs/*.pem
+certs/*.key
+certs/*.crt
+
+# OS
+.DS_Store
+Thumbs.db
